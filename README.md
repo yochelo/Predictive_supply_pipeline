@@ -67,9 +67,10 @@ Related Project
 This repository serves as the predictive analytics layer
 for the operational dispatch system developed in:
 
-Proyecto_Despachos
+---
 
-Español
+(Español) Proyecto_Despachos
+
 Pipeline Predictivo de Insumos
 
 Sistema de machine learning orientado a la predicción
@@ -79,7 +80,7 @@ El proyecto implementa una arquitectura incremental y reproducible
 que transforma reportes estructurados en datasets analíticos
 y modelos de forecast.
 
-Características principales
+Características principales:
 
 Procesamiento incremental e idempotente
 
