@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hospital_supply_ml"
+version = "0.1.0"
+description = "Healthcare supply ML pipeline"
+authors = [{name = "Marce"}]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["hospital_supply_ml*"]

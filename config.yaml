@@ -1,0 +1,36 @@
+project:
+  name: hospital-supply-ml
+  version: 0.2.0
+  root: "C:/proyectos/hospital_supply_ml"
+
+paths:
+  source_dir: "G:/Mi unidad/Biomedicos/reportes"
+  raw_data: "data/raw"
+  staging_data: "data/staging"
+  mart_data: "data/mart"
+  metadata: "data/metadata"
+  logs: "logs"
+  reports: "reports"
+
+ingestion:
+  incremental: true
+  manifest_file: "data/metadata/processed_files.parquet"
+
+validation:
+  strict_schema: true
+  quarantine_enabled: true
+  allowed_status:
+    - OK
+    - DEMANDA INSATISFECHA
+    - STOCK INSUFICIENTE
+
+forecast:
+  enabled: true
+  horizon_weeks: 4
+  backtest_weeks: 4
+  minimum_regular_weeks: 8
+
+logging:
+  level: INFO
+  structured: true
+  save_to_file: true

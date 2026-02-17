@@ -1,0 +1,50 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Packaging
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+notebooks/
+
+# =========================
+# Data
+# =========================
+data/*
+!data/mart/
+!data/mart/*.parquet
+
+# =========================
+# Logs & Reports
+# =========================
+logs/
+reports/metrics/
+reports/figures/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Misc
+# =========================
+*.log
+*.tmp
